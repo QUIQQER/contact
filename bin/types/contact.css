@@ -2,14 +2,14 @@
     position: relative;
 }
 
-.qui-form legend {
+:where(.qui-form legend) {
     background: #e8e8e8;
     float: left;
     padding: 5px 0 5px 5px;
     width: 100%;
 }
 
-.qui-formfield-body {
+:where(.qui-formfield-body) {
     clear: both;
     float: left;
     padding: 10px;
